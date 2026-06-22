@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+*.bak
+
+# Node
+node_modules/
+dist/
+.cache/
+
+# Project secrets & state
+email_config.json
+uploaded_resume.pdf
+uploaded_session.json
+session.json
+applied.json
+failed.json
+skipped.json
+users_db.json
+temp_resume.pdf
+gmail_credentials.json
+
+# Debug
+debug.html
+debug.png
+uvicorn_err.txt
+uvicorn_out.txt
+
+# OS
+Thumbs.db
+.DS_Store
+*.pdf

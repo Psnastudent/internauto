@@ -1,0 +1,3 @@
+# Backup of the original bot.py is preserved as bot_v1.py.bak (auto-created
+# the first time the new bot is run). The current authoritative entry point
+# is bot.py.
